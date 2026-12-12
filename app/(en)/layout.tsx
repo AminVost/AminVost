@@ -7,7 +7,7 @@ import { MobileTabBar } from "@/components/mobile-tab-bar";
 import { GoogleAnalytics } from "@/components/google-analytics";
 import { ResumeAssistantShell } from "@/components/resume-assistant/resume-assistant-shell";
 import { profile } from "@/data/profile";
-import { siteName } from "@/lib/seo";
+import { homeTitles, siteName } from "@/lib/seo";
 import { anta, manrope } from "../fonts";
 
 const googleSiteVerification = process.env.GOOGLE_SITE_VERIFICATION;
@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(profile.domain),
   title: {
-    default: "Amin Asadi Vosta (AminVost) | Full-Stack Software Engineer",
+    default: homeTitles.en,
     template: `%s | ${siteName}`,
   },
   description: profile.headline,

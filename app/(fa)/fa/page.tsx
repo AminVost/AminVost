@@ -12,7 +12,7 @@ import { absoluteUrl, pageMetadata, profilePageJsonLd, websiteJsonLd } from "@/l
 export const metadata: Metadata = pageMetadata({
   locale: "fa",
   description:
-    "وب‌سایت رسمی امین اسدی وسطی (AminVost)، برنامه نویس و توسعه‌دهنده وب در تهران؛ رزومه، نمونه‌کارها و تجربه حرفه‌ای در React، Next.js، PHP و هوش مصنوعی.",
+    "رزومه و نمونه‌کارهای امین اسدی وسطی (AminVost)، برنامه‌نویس وب در تهران. پروژه‌های واقعی با Next.js، React، PHP، React Native و OCR.",
   canonicalPath: "/fa",
   enPath: "/",
   faPath: "/fa",
@@ -32,12 +32,12 @@ export default function PersianHomePage() {
         <div className="home-hero-grid">
           <div className="home-hero-content">
             <div className="eyebrow"><span className="dot" /> AminVost · مهندس نرم‌افزار فول‌استک</div>
-            <h1>امین اسدی وسطی — <span>برنامه‌نویس و مهندس نرم‌افزار فول‌استک برای وب، موبایل و هوش مصنوعی کاربردی.</span></h1>
+            <h1>امین اسدی وسطی، <span>برنامه‌نویس فول‌استک در تهران</span></h1>
             <div className="hero-intro">
-              <p>من امین اسدی وسطی هستم؛ با نام امین اسدی و نام حرفه‌ای AminVost شناخته می‌شوم. برنامه نویس و مهندس نرم‌افزار فول‌استک در تهران هستم. تمرکز اصلی من روی توسعه وب‌اپلیکیشن‌های واقعی، اپلیکیشن‌های React Native، سیستم‌های API محور، PWA و پیاده‌سازی قابلیت‌های کاربردی هوش مصنوعی در محصولات واقعی است.</p>
+              <p>با نام امین اسدی و شناسهٔ <bdi lang="en">AminVost</bdi> هم شناخته می‌شوم. وب‌اپلیکیشن، اپ موبایل و API می‌سازم و قابلیت‌هایی مثل OCR و هوش مصنوعی را به محصولات واقعی اضافه می‌کنم.</p>
               <div className="hero-actions hero-actions-start">
                 <Link className="button primary" href="/fa/projects">مشاهده پروژه‌ها <span aria-hidden="true">↗</span></Link>
-                <Link className="button" href="/fa/resume">مشاهده رزومه</Link>
+                <Link className="button" href="/fa/resume">رزومه برنامه‌نویسی</Link>
                 <Link className="button" href="/fa/react-native-developer">تجربه توسعه موبایل</Link>
               </div>
             </div>

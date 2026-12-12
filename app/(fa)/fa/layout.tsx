@@ -7,7 +7,7 @@ import { MobileTabBar } from "@/components/mobile-tab-bar";
 import { GoogleAnalytics } from "@/components/google-analytics";
 import { ResumeAssistantShell } from "@/components/resume-assistant/resume-assistant-shell";
 import { profileFa } from "@/data/profile-fa";
-import { siteName } from "@/lib/seo";
+import { homeTitles, siteName } from "@/lib/seo";
 import { anta, manrope } from "../../fonts";
 
 const googleSiteVerification = process.env.GOOGLE_SITE_VERIFICATION;
@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(profileFa.domain),
   title: {
-    default: "امین اسدی وسطی | برنامه نویس و توسعه‌دهنده وب (AminVost)",
+    default: homeTitles.fa,
     template: `%s | ${siteName}`,
   },
   description: profileFa.headline,

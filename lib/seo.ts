@@ -4,6 +4,10 @@ import { profile } from "@/data/profile";
 export type SeoLocale = "en" | "fa";
 
 export const siteName = "AminVost";
+export const homeTitles = {
+  fa: "امین اسدی وسطی | برنامه‌نویس فول‌استک در تهران",
+  en: "Amin Vost (Amin Asadi Vosta) | Full-Stack Developer",
+} satisfies Record<SeoLocale, string>;
 export const siteUrl = profile.domain.replace(/\/$/, "");
 export const ogImageUrl = `${siteUrl}/og-image.png`;
 export const profileImageUrl = `${siteUrl}/profile/amin-asadi-vosta-profile.png`;
@@ -40,9 +44,7 @@ export function pageMetadata({
   const canonical = absoluteUrl(canonicalPath);
   const fullTitle = title
     ? `${title} | ${siteName}`
-    : locale === "fa"
-      ? "امین اسدی وسطی | برنامه نویس و توسعه‌دهنده وب (AminVost)"
-      : "Amin Asadi Vosta (AminVost) | Full-Stack Software Engineer";
+    : homeTitles[locale];
 
   return {
     ...(title ? { title } : {}),

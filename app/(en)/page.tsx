@@ -12,7 +12,7 @@ import { absoluteUrl, pageMetadata, profilePageJsonLd, websiteJsonLd } from "@/l
 export const metadata: Metadata = pageMetadata({
   locale: "en",
   description:
-    "Amin Asadi Vosta (AminVost), full-stack software engineer in Tehran. Portfolio and resume featuring Next.js, React, PHP, mobile apps and applied AI.",
+    "Portfolio and resume of Amin Vost (Amin Asadi Vosta), a full-stack developer in Tehran. See projects in Next.js, React Native, PHP and applied AI.",
   canonicalPath: "/",
   enPath: "/",
   faPath: "/fa",
@@ -34,7 +34,7 @@ export default function HomePage() {
             <div className="eyebrow"><span className="dot" /> AminVost · Full-stack software engineer</div>
             <h1>Amin Asadi Vosta — <span>full-stack software engineer for web, mobile & practical AI.</span></h1>
             <div className="hero-intro">
-              <p>I’m Amin Asadi Vosta, also known as AminVost — a full-stack developer and software engineer based in Tehran, Iran. I build production web applications, React Native mobile apps, API-driven systems, PWAs and practical AI features for real products and teams.</p>
+              <p>I’m Amin Asadi Vosta, also known as Amin Vost or AminVost — a full-stack developer and software engineer based in Tehran, Iran. I build production web applications, React Native mobile apps, API-driven systems, PWAs and practical AI features for real products and teams.</p>
               <div className="hero-actions hero-actions-start">
                 <Link className="button primary" href="/projects">Explore projects <span aria-hidden="true">↗</span></Link>
                 <Link className="button" href="/resume">View resume</Link>

@@ -6,7 +6,7 @@ import { absoluteUrl, breadcrumbJsonLd, pageMetadata, personId } from "@/lib/seo
 
 export const metadata: Metadata = pageMetadata({
   locale: "fa",
-  title: "رزومه امین اسدی وسطی — برنامه نویس",
+  title: "رزومه امین اسدی وسطی، برنامه‌نویس فول‌استک",
   description:
     "رزومه امین اسدی وسطی (AminVost)، برنامه‌نویس وب و مهندس نرم‌افزار؛ سوابق حرفه‌ای، مهارت‌ها، تحصیلات و دانلود رزومه فارسی و انگلیسی.",
   canonicalPath: "/fa/resume",
@@ -38,7 +38,7 @@ export default function PersianResumePage() {
         <div className="eyebrow">رزومه · AminVost</div>
         <h1>رزومه امین اسدی وسطی — مهندس نرم‌افزار فول‌استک</h1>
         <p>{profileFa.summary}</p>
-        <p>برای آشنایی بیشتر با امین اسدی وسطی، <Link href="/fa">وب‌سایت شخصی</Link> و <Link href="/fa/projects">نمونه‌کارهای برنامه‌نویسی</Link> را ببینید.</p>
+        <p>برای آشنایی بیشتر با امین اسدی وسطی، <Link href="/fa">وب‌سایت امین اسدی وسطی</Link> و <Link href="/fa/projects">نمونه‌کارهای برنامه‌نویسی</Link> را ببینید.</p>
         <div className="resume-downloads">
           <a className="button primary" href="/cv/Amin-Asadi-Vosta-FA.docx" download>دانلود رزومه فارسی ↓</a>
           <a className="button" href="/cv/Amin-Asadi-Vosta-FullStack.docx" download>رزومه انگلیسی Full-Stack ↓</a>
